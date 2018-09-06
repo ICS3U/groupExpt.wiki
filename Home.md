@@ -1,4 +1,4 @@
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
+
 This is not worth any marks but must be completed in order for you to submit your assignments
 
 ### Create a private repository (repo for short) for the course.
@@ -7,7 +7,7 @@ This is not worth any marks but must be completed in order for you to submit you
   [get your github id](https://github.com)
 2. Once you have your github id, go to [this link](put your assignment link from github classroom here) to create your private repository for this course.  **FOR YOUR TEAM NAME USE YOUR REAL NAME.  I need this to find you in the grading roster**.
 
-![](https://scs.senecac.on.ca/~catherine.leung/img/lab0-g.png)
+![](https://github.com/ICS3U/groupExpt/wiki/Home/_edit)
 
 3. Go to [the course organization](https://github.com/your-org)
   * You will now see a repository named assignmentName-***your name***.  The repo named after you, is your private repo.  Only you and I can see that repository.  It is what you will use for the rest of this lab
